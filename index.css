@@ -1,0 +1,55 @@
+body {
+    background-image: url("./FEDEX_Portada_1200x590_1.jpg");
+    background-size: cover;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+    
+}
+
+.container{
+    background-color: rgb(198, 207, 227);
+    width: 50%;
+    margin: auto;
+    border-radius: 10px;
+    border: 7px solid;
+
+}
+h1{
+    text-align: center;
+    font-size: 100px;
+    color: rgb(23, 109, 184);
+}
+
+h2{
+    text-align: center;
+font-size: 150px;
+color: rgb(25, 117, 198);
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+   
+}
+
+#increment-btn {
+    background: darkred;
+}
+#decrement-btn {
+    background: rgb(14, 16, 142);
+}
+
+#save-btn {
+    background: darkgreen;
+}
+
+#reset-btn{
+      background: rgb(191, 16, 144);
+}
